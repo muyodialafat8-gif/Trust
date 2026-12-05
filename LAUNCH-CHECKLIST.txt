@@ -1,0 +1,18 @@
+TRUST V2 — SAFE LAUNCH CHECKLIST
+
+[ ] Extract ZIP
+[ ] Upload extracted files to GitHub repository root
+[ ] Confirm index.html is at repository root
+[ ] Confirm assets/app.js and assets/styles.css exist
+[ ] Confirm config.js exists and contains only the public anon key
+[ ] Deploy a Vercel Preview
+[ ] Test landing page on Android
+[ ] Test member login with an existing provisioned account
+[ ] Test profile lookup
+[ ] Test savings/group/loan reads
+[ ] Test savings request insert (only if current RLS allows it)
+[ ] Test loan application insert (only if current RLS allows it)
+[ ] Review exact RLS policies before enabling anything else
+
+DO NOT enable real money operations until server-side authorization, provider
+integrations, ledger controls, audit logging, MFA and end-to-end tests are done.
