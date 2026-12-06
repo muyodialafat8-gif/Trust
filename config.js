@@ -1,6 +1,3 @@
-// Supabase public browser configuration.
-// This anon key is intended for client-side use. Keep all privileged secrets server-side.
-window.TRUST_CONFIG = {
-  supabaseUrl: "https://fljcqrusnqtchqfhxmhm.supabase.co",
-  supabaseAnonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZsamNxcnVzbnF0Y2hxZmh4bWhtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MzUzMjIsImV4cCI6MjExMTIxMTMyMn0.Y9WhsZoHMidweb6GkPb-U8v6GrNu7ymkfxEhpHpeZh8"
-};
+// Use only the Supabase anon/public or publishable key. Never use service_role here.
+export const SUPABASE_URL = "https://fljcqrusnqtchqfhxmhm.supabase.co";
+export const SUPABASE_ANON_KEY = "PASTE_YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY_HERE";

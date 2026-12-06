@@ -1,18 +1,16 @@
-TRUST V2 — SAFE LAUNCH CHECKLIST
+TRUST DEPLOYMENT CHECKLIST
+[ ] index.html at repository root
+[ ] config.js at repository root
+[ ] config.example.js at repository root
+[ ] README.md at repository root
+[ ] LAUNCH-CHECKLIST.txt at repository root
+[ ] assets/app.js exists (lowercase)
+[ ] assets/styles.css exists
+[ ] supabase/READ_ONLY_DIAGNOSTICS.sql exists
+[ ] config.js contains correct Supabase URL and public anon/publishable key
+[ ] No service_role key or password committed
+[ ] All changes committed and Vercel deployment is Ready
+[ ] Test using a non-admin account
 
-[ ] Extract ZIP
-[ ] Upload extracted files to GitHub repository root
-[ ] Confirm index.html is at repository root
-[ ] Confirm assets/app.js and assets/styles.css exist
-[ ] Confirm config.js exists and contains only the public anon key
-[ ] Deploy a Vercel Preview
-[ ] Test landing page on Android
-[ ] Test member login with an existing provisioned account
-[ ] Test profile lookup
-[ ] Test savings/group/loan reads
-[ ] Test savings request insert (only if current RLS allows it)
-[ ] Test loan application insert (only if current RLS allows it)
-[ ] Review exact RLS policies before enabling anything else
-
-DO NOT enable real money operations until server-side authorization, provider
-integrations, ledger controls, audit logging, MFA and end-to-end tests are done.
+Preview only. Do not use for real money until backend security, permissions,
+audit logging and payment integrations are implemented and tested.
