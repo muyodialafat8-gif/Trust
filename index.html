@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081629">
+  <title>TRUST — Your money. Your future. Our TRUST.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#081629;--navy2:#10243d;--gold:#d9b66f;--gold2:#f0d99f;--ink:#152238;--muted:#6d7b8d;--paper:#f5f7fa;--line:#e6ebf1;--white:#fff;--green:#16845b;--red:#b64747;--shadow:0 18px 50px rgba(10,27,49,.10)}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+    .topbar{height:72px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1180px)/2));position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(255,255,255,.08)}
+    .brand{display:flex;align-items:center;gap:11px;font:800 22px Manrope,sans-serif;letter-spacing:.08em}.mark{width:37px;height:37px;border:1.5px solid var(--gold);color:var(--gold);border-radius:11px;display:grid;place-items:center;font:800 19px Manrope}.brand small{display:block;font:500 9px "DM Sans";letter-spacing:.18em;color:#b8c3d1;margin-top:1px}
+    .navlinks{display:flex;align-items:center;gap:26px}.navlinks a{color:#d8e0e9;text-decoration:none;font-size:13px}.navlinks a:hover{color:var(--gold2)}.nav-actions{display:flex;gap:10px;align-items:center}
+    .btn{border:0;border-radius:10px;padding:12px 17px;font-weight:700;font-size:13px}.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#172235}.btn-outline{background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff}.btn-dark{background:var(--navy);color:#fff}.btn-light{background:#edf1f5;color:var(--navy)}.btn:disabled{opacity:.45;cursor:not-allowed}
+    .hero{background:radial-gradient(ellipse at 78% 20%,#1d3b5e 0,transparent 40%),linear-gradient(120deg,#081629,#10243d);color:white;padding:76px 22px 86px}.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:.2em;font-weight:700;text-transform:uppercase}.hero h1{font:800 clamp(42px,6vw,68px)/1.08 Manrope,sans-serif;letter-spacing:-.045em;margin:18px 0}.hero h1 span{color:var(--gold2)}.hero p{color:#c5d0dc;line-height:1.75;max-width:570px;font-size:16px}.hero-ctas{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.hero-note{font-size:12px!important;color:#9eafc1!important;margin-top:24px}
+    .visual{background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.035));border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:25px;box-shadow:0 25px 70px rgba(0,0,0,.22);transform:rotate(1deg)}.visual-head{display:flex;justify-content:space-between;color:#dbe4ee;font-size:12px}.visual-balance{font:700 34px Manrope;margin:24px 0 4px}.visual-sub{font-size:11px;color:#aebdcd}.visual-line{height:1px;background:rgba(255,255,255,.15);margin:22px 0}.visual-row{display:flex;justify-content:space-between;align-items:center;margin:14px 0;font-size:12px;color:#e2e9f0}.pill{border-radius:99px;padding:6px 9px;background:rgba(217,182,111,.15);color:var(--gold2);font-size:10px}
+    .section{max-width:1180px;margin:auto;padding:66px 22px}.section-head{text-align:center;max-width:660px;margin:0 auto 34px}.section-head h2{font:800 30px Manrope;margin:10px 0}.section-head p{color:var(--muted);line-height:1.7}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.feature{background:#fff;border:1px solid var(--line);border-radius:17px;padding:24px;box-shadow:0 8px 25px rgba(10,27,49,.035)}.feature-icon{width:42px;height:42px;border-radius:13px;background:#fbf5e9;color:#99752e;display:grid;place-items:center;font-size:20px}.feature h3{font:700 17px Manrope;margin:18px 0 8px}.feature p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
+    .trust-strip{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.strip-inner{max-width:1180px;margin:auto;padding:20px 22px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#647286;font-size:12px}.strip-inner strong{color:var(--navy)}
+    footer{background:var(--navy);color:#aebdcd;padding:30px 22px;font-size:12px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-inner strong{color:#fff}
+    .auth-wrap{min-height:calc(100vh - 72px);padding:42px 18px;display:grid;place-items:center;background:linear-gradient(135deg,#edf1f5,#f8f9fb)}.auth-card{width:min(100%,460px);background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow)}.auth-card h2{font:800 26px Manrope;margin:6px 0}.muted{color:var(--muted);font-size:13px;line-height:1.6}.field{display:grid;gap:7px;margin:17px 0}.field label{font-size:12px;font-weight:700;color:#3d4a5c}.field input,.field select,.field textarea{width:100%;padding:13px 14px;border:1px solid #dce3eb;border-radius:10px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#b8944d;box-shadow:0 0 0 3px rgba(217,182,111,.16)}.full{width:100%}.auth-switch{display:flex;gap:8px;margin:20px 0 0;font-size:12px;justify-content:center}.linkbtn{border:0;background:none;color:#9a762f;font-weight:700;padding:0}.notice{padding:11px 13px;border-radius:10px;background:#f4f6f8;color:#526174;font-size:12px;line-height:1.5;margin:13px 0}.notice.error{background:#fff0f0;color:#9f3636}.notice.success{background:#eaf7f0;color:#176444}
+    .app-shell{min-height:calc(100vh - 72px);display:grid;grid-template-columns:245px 1fr}.sidebar{background:#fff;border-right:1px solid var(--line);padding:25px 15px}.side-label{font-size:10px;letter-spacing:.16em;color:#98a4b3;font-weight:700;padding:10px 12px}.sidebtn{display:flex;gap:11px;align-items:center;padding:12px;border-radius:10px;border:0;background:transparent;width:100%;text-align:left;color:#536176;font-size:13px;margin:3px 0}.sidebtn.active,.sidebtn:hover{background:#f8f2e6;color:#73551d;font-weight:700}.main{padding:32px;max-width:1250px;width:100%;margin:0 auto}.welcome{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:25px}.welcome h1{font:800 25px Manrope;margin:0 0 5px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.stat{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px}.stat small{color:var(--muted);font-size:11px}.stat strong{display:block;font:800 25px Manrope;margin-top:12px}.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;margin-top:18px}.panel h3{font:700 16px Manrope;margin:0 0 8px}.panel p{font-size:13px;color:var(--muted);line-height:1.65}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.quick{border:1px solid var(--line);background:#fff;border-radius:12px;padding:16px;text-align:left}.quick strong{display:block;margin:7px 0 4px;font-size:13px}.quick span{color:var(--muted);font-size:11px}.mobile-nav{display:none}.hidden{display:none!important}
+    @media(max-width:800px){.navlinks{display:none}.hero{padding:55px 20px}.hero-inner{grid-template-columns:1fr}.visual{max-width:500px}.feature-grid{grid-template-columns:1fr}.app-shell{display:block}.sidebar{display:none}.main{padding:22px 16px 95px}.stats{grid-template-columns:1fr 1fr}.quick-grid{grid-template-columns:1fr}.mobile-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom));z-index:20}.mobile-nav button{border:0;background:none;color:#68778a;font-size:10px;display:grid;gap:4px;justify-items:center}.mobile-nav button.active{color:#96712d;font-weight:700}.mobile-nav b{font-size:17px}.welcome{align-items:flex-start}.welcome .btn{padding:10px}.strip-inner{justify-content:center}.auth-card{padding:24px 20px}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="mark">T</div><div>TRUST<small>SAVING TOGETHER</small></div></div>
+  <nav class="navlinks"><a href="#how">How it works</a><a href="#features">Features</a><a href="#about">About TRUST</a></nav>
+  <div class="nav-actions"><button class="btn btn-outline" id="navLogin">Member login</button><button class="btn btn-gold" id="navJoin">Get started</button></div>
+</header>
+
+<main id="landing">
+  <section class="hero"><div class="hero-inner">
+    <div><div class="eyebrow">Private membership · Uganda · UGX</div>
+      <h1>Your money.<br><span>Your future.</span><br>Our TRUST.</h1>
+      <p>A smarter, clearer place to build your savings, support shared goals and manage your financial journey together.</p>
+      <div class="hero-ctas"><button class="btn btn-gold" id="heroJoin">Get started ↗</button><button class="btn btn-outline" id="heroLogin">Member login</button></div>
+      <p class="hero-note">Invite-based membership · Personal and group savings · Built for clarity and accountability</p>
+    </div>
+    <div class="visual"><div class="visual-head"><span>TRUST MEMBER SPACE</span><span class="pill">UGX · Uganda</span></div><div class="visual-balance">Your goals, organised.</div><div class="visual-sub">A clear view of your savings journey</div><div class="visual-line"></div><div class="visual-row"><span>Personal savings</span><span class="pill">Track progress</span></div><div class="visual-row"><span>Group savings</span><span class="pill">Grow together</span></div><div class="visual-row"><span>Loan requests</span><span class="pill">Member workflow</span></div><div class="visual-line"></div><div class="visual-sub">Your money. Your future. Our TRUST.</div></div>
+  </div></section>
+  <div class="trust-strip"><div class="strip-inner"><span><strong>UGX</strong> · Local currency</span><span><strong>PRIVATE</strong> · Invite membership</span><span><strong>COMMUNITY</strong> · Shared goals</span><span><strong>CLARITY</strong> · Organised records</span></div></div>
+  <section class="section" id="features"><div class="section-head"><div class="eyebrow">Your TRUST journey</div><h2>Save together. Grow together.</h2><p>Personal goals, group savings and member services in one organised space.</p></div>
+    <div class="feature-grid">
+      <article class="feature"><div class="feature-icon">◎</div><h3>Personal savings</h3><p>Keep your personal savings journey organised and review account information available to your membership.</p></article>
+      <article class="feature"><div class="feature-icon">♧</div><h3>Group savings</h3><p>Bring members together around shared goals with a clearer view of group participation.</p></article>
+      <article class="feature"><div class="feature-icon">↗</div><h3>Member loan workflow</h3><p>Submit and follow loan applications. Funding and repayment features remain subject to secure backend activation.</p></article>
+    </div>
+  </section>
+  <section class="section" id="how" style="padding-top:0"><div class="section-head"><div class="eyebrow">Simple by design</div><h2>A trusted space for members</h2><p>Membership is private and invite-based. Sign in to access your member workspace.</p><button class="btn btn-dark" id="bottomJoin">Join TRUST</button></div></section>
+</main>
+
+<section id="auth" class="auth-wrap hidden">
+  <div class="auth-card">
+    <div class="eyebrow">TRUST member access</div><h2 id="authTitle">Member login</h2><p class="muted" id="authSubtitle">Sign in to access your savings space securely.</p>
+    <div id="authMessage" class="hidden"></div>
+    <form id="authForm">
+      <div class="field hidden" id="nameField"><label for="fullName">Full name</label><input id="fullName" autocomplete="name" placeholder="Your full name"></div>
+      <div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+      <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required minlength="8" placeholder="At least 8 characters"></div>
+      <button class="btn btn-gold full" id="authSubmit" type="submit">Sign in</button>
+    </form>
+    <div class="auth-switch"><span id="switchText">New to TRUST?</span><button class="linkbtn" id="switchMode">Request an account</button></div>
+    <div class="auth-switch"><button class="linkbtn" id="backHome">← Back to TRUST home</button></div>
+    <div class="notice">For private membership, registration may require an invitation and confirmation by a TRUST administrator.</div>
+  </div>
+</section>
+
+<section id="workspace" class="app-shell hidden">
+  <aside class="sidebar">
+    <div class="side-label">MEMBER SPACE</div>
+    <button class="sidebtn active" data-view="overview">⌂ &nbsp; Overview</button>
+    <button class="sidebtn" data-view="savings">◉ &nbsp; My savings</button>
+    <button class="sidebtn" data-view="groups">♧ &nbsp; Savings groups</button>
+    <button class="sidebtn" data-view="loans">↗ &nbsp; Loans</button>
+    <button class="sidebtn" data-view="profile">○ &nbsp; My profile</button>
+    <div class="side-label">ACCOUNT</div><button class="sidebtn" id="logoutSide">↪ &nbsp; Sign out</button>
+  </aside>
+  <div class="main">
+    <div class="welcome"><div><div class="eyebrow">WELCOME TO TRUST</div><h1 id="welcomeName">Your member space</h1><div class="muted" id="welcomeEmail"></div></div><button class="btn btn-light" id="logoutTop">Sign out</button></div>
+    <div id="viewOverview">
+      <div class="stats"><div class="stat"><small>Personal savings accounts</small><strong id="accountCount">—</strong></div><div class="stat"><small>Group memberships</small><strong id="groupCount">—</strong></div><div class="stat"><small>Loan applications</small><strong id="loanCount">—</strong></div></div>
+      <div class="panel"><h3>Your TRUST overview</h3><p id="overviewText">Your member workspace is loading. Financial balances are not calculated in the browser; only verified ledger records should be used for balances.</p><div class="notice">Payment processing is not enabled yet. Do not send money to any number or account claiming to be an official TRUST payment channel until the MTN and Airtel integrations are activated and verified.</div></div>
+      <div class="panel"><h3>Quick access</h3><div class="quick-grid"><button class="quick" data-view="savings"><b>◉</b><strong>My savings</strong><span>View account information</span></button><button class="quick" data-view="groups"><b>♧</b><strong>My groups</strong><span>View group memberships</span></button><button class="quick" data-view="loans"><b>↗</b><strong>Loans</strong><span>View loan applications</span></button></div></div>
+    </div>
+    <div id="viewSavings" class="hidden"><div class="panel"><h3>My savings accounts</h3><p>Accounts associated with your membership.</p><div id="savingsList" class="muted">Loading…</div></div></div>
+    <div id="viewGroups" class="hidden"><div class="panel"><h3>My savings groups</h3><p>Groups where your membership is recorded.</p><div id="groupsList" class="muted">Loading…</div></div></div>
+    <div id="viewLoans" class="hidden"><div class="panel"><h3>Loan applications</h3><p>Application records associated with your membership.</p><div id="loansList" class="muted">Loading…</div><div class="notice">Submitting applications and making funding or repayment entries will be enabled after matching the exact existing schema and deploying protected server-side database functions.</div></div></div>
+    <div id="viewProfile" class="hidden"><div class="panel"><h3>My profile</h3><p id="profileDetails">Loading profile…</p></div></div>
+    <div class="mobile-nav"><button class="active" data-view="overview"><b>⌂</b>Home</button><button data-view="savings"><b>◉</b>Savings</button><button data-view="groups"><b>♧</b>Groups</button><button data-view="loans"><b>↗</b>Loans</button><button data-view="profile"><b>○</b>Profile</button></div>
+  </div>
+</section>
+<footer id="footer"><div class="footer-inner"><div><strong>TRUST</strong><br>Your money. Your future. Our TRUST.</div><div>Private membership · Uganda · UGX</div><div>Website by Marvin Jairo · Marvin Tech Studios</div></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./config.js"></script>
+<script>
+(() => {
+  const cfg = window.TRUST_CONFIG || {};
+  const clientReady = !!(window.supabase && cfg.url && cfg.anonKey && !String(cfg.anonKey).includes("PASTE_"));
+  const db = clientReady ? window.supabase.createClient(cfg.url, cfg.anonKey, {auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}}) : null;
+  const $ = id => document.getElementById(id);
+  let mode = "login", currentUser = null, profile = null;
+  const landing=$("landing"), auth=$("auth"), workspace=$("workspace"), footer=$("footer");
+  function show(page){landing.classList.toggle("hidden",page!=="home");auth.classList.toggle("hidden",page!=="auth");workspace.classList.toggle("hidden",page!=="app");footer.classList.toggle("hidden",page==="app");window.scrollTo(0,0)}
+  function message(text,type=""){const el=$("authMessage");el.textContent=text;el.className="notice "+type;}
+  function openAuth(next){mode=next; $("authTitle").textContent=next==="signup"?"Request membership":"Member login";$("authSubtitle").textContent=next==="signup"?"Create your member login. Your membership may require an invitation and administrator approval.":"Sign in to access your savings space securely."; $("nameField").classList.toggle("hidden",next!=="signup");$("fullName").required=next==="signup";$("authSubmit").textContent=next==="signup"?"Create account":"Sign in";$("switchText").textContent=next==="signup"?"Already registered?":"New to TRUST?";$("switchMode").textContent=next==="signup"?"Member login":"Request an account";$("authMessage").classList.add("hidden");show("auth")}
+  ["navLogin","heroLogin"].forEach(id=>$(id).onclick=()=>openAuth("login"));
+  ["navJoin","heroJoin","bottomJoin"].forEach(id=>$(id).onclick=()=>openAuth("signup"));
+  $("backHome").onclick=()=>show("home");
+  $("switchMode").onclick=()=>openAuth(mode==="login"?"signup":"login");
+  $("authForm").onsubmit=async e=>{e.preventDefault();if(!db){message("Supabase is not configured yet. Add your project's public anon/publishable key to config.js, then reload.","error");return}const email=$("email").value.trim(),password=$("password").value; $("authSubmit").disabled=true;
+    try{let result;if(mode==="signup"){result=await db.auth.signUp({email,password,options:{data:{full_name:$("fullName").value.trim()}}});}else{result=await db.auth.signInWithPassword({email,password});}if(result.error)throw result.error;if(mode==="signup"&&!result.data.session){message("Account request created. Check your email to confirm your address. Membership access may still require an invitation or administrator approval.","success");}else{await loadApp(result.data.user);}}catch(err){message(err.message||"Unable to complete sign-in.","error")}finally{$("authSubmit").disabled=false}};
+  async function fetchRows(table,select,filterCol,uid){const {data,error}=await db.from(table).select(select).eq(filterCol,uid).limit(30);if(error)throw error;return data||[]}
+  function renderRows(el,rows,fields,empty){if(!rows.length){el.textContent=empty;return}const wrap=document.createElement("div");rows.forEach(row=>{const card=document.createElement("div");card.style.cssText="padding:12px 0;border-bottom:1px solid #edf0f4;font-size:13px";card.textContent=fields.map(f=>row[f]===null||row[f]===undefined?"":String(row[f])).filter(Boolean).join(" · ")||"Record";wrap.appendChild(card)});el.replaceChildren(wrap)}
+  async function loadApp(user){currentUser=user;show("app");$("welcomeEmail").textContent=user.email||"";$("welcomeName").textContent="Your member space";$("accountCount").textContent="—";$("groupCount").textContent="—";$("loanCount").textContent="—";$("overviewText").textContent="Loading your member information…";
+    try{const {data:p,error:pe}=await db.from("profiles").select("id,full_name,phone,role,is_active").eq("id",user.id).maybeSingle();if(pe)throw pe;profile=p;$("welcomeName").textContent=p?.full_name||"Welcome to TRUST";$("profileDetails").textContent=[p?.full_name,p?.phone,p?.role,p?.is_active===false?"Inactive":"Active"].filter(Boolean).join(" · ")||"Your profile has been created. Some profile fields may not yet be completed.";
+      const [accounts,groups,loans]=await Promise.all([
+        fetchRows("savings_accounts","id,account_type,currency,group_id","owner_id",user.id).catch(()=>[]),
+        fetchRows("group_members","group_id,member_role,joined_at","user_id",user.id).catch(()=>[]),
+        fetchRows("loan_applications","id,amount_requested,term_months,status","user_id",user.id).catch(()=>[])
+      ]);
+      $("accountCount").textContent=accounts.length;$("groupCount").textContent=groups.length;$("loanCount").textContent=loans.length;$("overviewText").textContent="Your account is connected. Counts reflect records currently visible to your signed-in account; balances are intentionally not estimated.";
+      renderRows($("savingsList"),accounts,["account_type","currency"],"No savings accounts are currently visible.");renderRows($("groupsList"),groups,["member_role","joined_at"],"No group memberships are currently visible.");renderRows($("loansList"),loans,["amount_requested","term_months","status"],"No loan applications are currently visible.");
+    }catch(err){$("overviewText").textContent="Signed in, but some member records could not be loaded. This may mean a table column or access policy differs from the current setup. No financial action has been performed."; $("profileDetails").textContent=err.message||"Profile lookup unavailable."}
+  }
+  function switchView(name){["overview","savings","groups","loans","profile"].forEach(v=>$("view"+v[0].toUpperCase()+v.slice(1)).classList.toggle("hidden",v!==name));document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===name));}
+  document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>switchView(b.dataset.view)));
+  async function logout(){if(db)await db.auth.signOut();currentUser=null;profile=null;show("home")}
+  $("logoutSide").onclick=logout;$("logoutTop").onclick=logout;
+  async function init(){if(!db)return;const {data:{session}}=await db.auth.getSession();if(session?.user)await loadApp(session.user);db.auth.onAuthStateChange((_event,session)=>{if(session?.user&&!currentUser)loadApp(session.user);else if(!session) {currentUser=null;show("home")}})}
+  if(!clientReady){const n=document.createElement("div");n.className="notice";n.style.cssText="max-width:1180px;margin:14px auto;padding:12px 20px";n.textContent="Supabase connection needs its public anon/publishable key in config.js before member sign-in can work.";document.querySelector(".topbar").after(n)}
+  init();
+})();
+</script>
+</body>
+</html>
